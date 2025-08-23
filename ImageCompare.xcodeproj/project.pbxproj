@@ -6,6 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1A0B7A612E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A602E59CD2300695AFA /* PrivacyInfo.xcprivacy */; };
+		1A0B7A622E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A602E59CD2300695AFA /* PrivacyInfo.xcprivacy */; };
+		1A0B7A632E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A602E59CD2300695AFA /* PrivacyInfo.xcprivacy */; };
+		1A0B7A7B2E59DB2400695AFA /* Licenses.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7A2E59DB0B00695AFA /* Licenses.txt */; };
+		1A0B7A7C2E59DB2400695AFA /* Licenses.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7A2E59DB0B00695AFA /* Licenses.txt */; };
+		1A0B7A7D2E59DB2400695AFA /* Licenses.txt in Resources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7A2E59DB0B00695AFA /* Licenses.txt */; };
+		1A0B7A802E59DD0B00695AFA /* LicensesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7F2E59DCD000695AFA /* LicensesViewController.swift */; };
+		1A0B7A812E59DD0B00695AFA /* LicensesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7F2E59DCD000695AFA /* LicensesViewController.swift */; };
+		1A0B7A822E59DD0B00695AFA /* LicensesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0B7A7F2E59DCD000695AFA /* LicensesViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1A67155B2E4E4D6000C00768 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +36,30 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		1A0B7A602E59CD2300695AFA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1A0B7A7A2E59DB0B00695AFA /* Licenses.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Licenses.txt; sourceTree = "<group>"; };
+		1A0B7A7F2E59DCD000695AFA /* LicensesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensesViewController.swift; sourceTree = "<group>"; };
 		1A67154D2E4E4D6000C00768 /* ImageCompare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageCompare.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A67155A2E4E4D6000C00768 /* ImageCompareTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCompareTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A6715642E4E4D6000C00768 /* ImageCompareUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageCompareUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1A0B7A5B2E59CA1700695AFA /* Exceptions for "ImageCompare" folder in "ImageCompare" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 1A67154C2E4E4D6000C00768 /* ImageCompare */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1A67154F2E4E4D6000C00768 /* ImageCompare */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1A0B7A5B2E59CA1700695AFA /* Exceptions for "ImageCompare" folder in "ImageCompare" target */,
+			);
 			path = ImageCompare;
 			sourceTree = "<group>";
 		};
@@ -72,9 +100,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1A0B7A7E2E59DCB000695AFA /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				1A0B7A7F2E59DCD000695AFA /* LicensesViewController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
 		1A6715442E4E4D6000C00768 = {
 			isa = PBXGroup;
 			children = (
+				1A0B7A7E2E59DCB000695AFA /* UI */,
+				1A0B7A7A2E59DB0B00695AFA /* Licenses.txt */,
+				1A0B7A602E59CD2300695AFA /* PrivacyInfo.xcprivacy */,
 				1A67154F2E4E4D6000C00768 /* ImageCompare */,
 				1A67155D2E4E4D6000C00768 /* ImageCompareTests */,
 				1A6715672E4E4D6000C00768 /* ImageCompareUITests */,
@@ -212,6 +251,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A7B2E59DB2400695AFA /* Licenses.txt in Resources */,
+				1A0B7A612E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -219,6 +260,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A7D2E59DB2400695AFA /* Licenses.txt in Resources */,
+				1A0B7A622E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,6 +269,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A7C2E59DB2400695AFA /* Licenses.txt in Resources */,
+				1A0B7A632E59CD2300695AFA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +281,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A802E59DD0B00695AFA /* LicensesViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +289,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A812E59DD0B00695AFA /* LicensesViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +297,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1A0B7A822E59DD0B00695AFA /* LicensesViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -399,8 +447,10 @@
 				DEVELOPMENT_TEAM = K3U4CRQ8KK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageCompare/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = CompareImage;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos so you can select images to compare.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -430,8 +480,10 @@
 				DEVELOPMENT_TEAM = K3U4CRQ8KK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ImageCompare/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = CompareImage;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to your photos so you can select images to compare.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

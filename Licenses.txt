@@ -1,0 +1,38 @@
+Acknowledgements
+
+This app includes third-party components:
+
+• OpenCLIP — MIT License — https://github.com/mlfoundations/open_clip
+• Model weights: CLIP ViT-B/32 (pretrained "laion2b_s34b_b79k") — MIT License — https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K
+
+Copyright:
+- OpenCLIP contributors
+- LAION e.V. and the model authors
+
+---- Begin MIT License ----
+MIT License
+
+Copyright (c) OpenCLIP contributors
+Copyright (c) LAION e.V. and the model authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the “Software”), to deal
+in the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+---- End MIT License ----
+
+Recommended citations:
+- Radford et al. (2021). Learning Transferable Visual Models From Natural Language Supervision (CLIP).
+- Cherti, Beaumont, Wightman et al. (2023). Reproducible scaling laws for contrastive language-image learning (OpenCLIP).

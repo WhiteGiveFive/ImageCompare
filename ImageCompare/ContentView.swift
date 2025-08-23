@@ -11,6 +11,8 @@ struct ContentView: View {
     @State private var similarity: Float?
     @State private var errorMessage: String?
     @State private var encoder: OpenCLIPMobileEncoder?
+    @State private var showLicenses = false
+    @State private var showDisclaimer = false
 
     // Change this to your exported model base name (without extension)
     private let modelBaseName = "ViT-B-32_laion2b_s34b_b79k_ImageEncoder"
@@ -52,10 +54,24 @@ struct ContentView: View {
                     Text(err).foregroundColor(.red)
                 }
 
+                // Persistent in-app disclaimer (non-legal advice)
+                Text("Important: AI models can be inaccurate. The similarity score is for reference only and should not replace your own judgement. Use at your own discretion. The developer of this app is not responsible for any consequences arising from use of the app.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+
                 Spacer()
             }
             .padding()
             .navigationTitle("OpenCLIP Similarity")
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button("Disclaimer") { showDisclaimer = true }
+                }
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button("Licenses") { showLicenses = true }
+                }
+            }
             .onChangeCompat(of: pickerItem1) { newValue in
                 loadImage(from: newValue, into: $image1)
             }
@@ -64,6 +80,12 @@ struct ContentView: View {
             }
             .task {
                 await loadModel()
+            }
+            .sheet(isPresented: $showLicenses) {
+                LicensesScreen()
+            }
+            .sheet(isPresented: $showDisclaimer) {
+                DisclaimerView()
             }
         }
     }
@@ -122,6 +144,38 @@ extension View {
             }
         } else {
             self.onChange(of: value, perform: action)
+        }
+    }
+}
+
+struct DisclaimerView: View {
+    @Environment(\.dismiss) private var dismiss
+
+    private let text = """
+This app uses AI models to estimate image similarity. AI systems can make mistakes. Results may be inaccurate, incomplete, or unsuitable for your specific situation.
+
+• The similarity score is provided for reference only and should not replace your own judgement.
+• You are responsible for how you use the app and its outputs.
+• The developer is not liable for any decisions, losses, or consequences arising from use of the app.
+
+By using this app you acknowledge and accept the above.
+"""
+
+    var body: some View {
+        NavigationView {
+            ScrollView {
+                Text(text)
+                    .font(.body)
+                    .foregroundStyle(.primary)
+                    .padding()
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .navigationTitle("Disclaimer")
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
         }
     }
 }
